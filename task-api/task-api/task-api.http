@@ -1,0 +1,64 @@
+@task-api_HostAddress = https://localhost:7000
+
+### Get all tasks
+GET {{task-api_HostAddress}}/api/tasks
+Accept: application/json
+
+###
+
+### Get tasks by status - InProgress (0)
+GET {{task-api_HostAddress}}/api/tasks?status=0
+Accept: application/json
+
+###
+
+### Get tasks by status - Completed (1)
+GET {{task-api_HostAddress}}/api/tasks?status=1
+Accept: application/json
+
+###
+
+### Get task by ID
+GET {{task-api_HostAddress}}/api/tasks/1
+Accept: application/json
+
+###
+
+### Create new task
+POST {{task-api_HostAddress}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Học ASP.NET Core",
+  "description": "Hoàn thành bài tập tuần 4",
+  "status": 0
+}
+
+###
+
+### Update task
+PUT {{task-api_HostAddress}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Học ASP.NET Core",
+  "description": "Đã hoàn thành bài tập",
+  "status": 1
+}
+
+###
+
+### Partial update task (only status)
+PUT {{task-api_HostAddress}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "status": 1
+}
+
+###
+
+### Delete task
+DELETE {{task-api_HostAddress}}/api/tasks/1
+
+###

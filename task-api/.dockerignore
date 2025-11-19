@@ -1,0 +1,30 @@
+# Directories
+**/bin/
+**/obj/
+**/out/
+**/logs/
+**/TestResults/
+
+# Files
+**/*.user
+**/*.userosscache
+**/*.suo
+**/*.swp
+**/.DS_Store
+**/.vs/
+**/.vscode/
+**/.idea/
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+!README.md
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
